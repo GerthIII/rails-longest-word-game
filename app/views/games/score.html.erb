@@ -1,0 +1,11 @@
+<%= link_to "Play again?", new_path, class: "btn btn-primary" %>
+
+<div class="results">
+<% if @included == false %>
+  <p>cheater</p>
+<% elsif !@is_word %>
+  <p>Sorry, that word doesn't exist!</p>
+<% else %>
+  <p>Nice Word!</p>
+<% end %>
+</div>
